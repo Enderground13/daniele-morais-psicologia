@@ -14,24 +14,36 @@ const homeCareCities = seoMatrix.pages.filter(
   canonicalPath="/"
 >
   <section class="hero">
-    <span class="badge">Psicanálise Winnicottiana • Online e Domiciliar ({PROFILE.crp})</span>
-    <h1>Psicóloga Online e Atendimento Domiciliar em Guarujá e Santos</h1>
-    <p class="hero-sub">
-      Um espaço seguro e sigiloso de escuta clínica (Psicanálise Winnicottiana) para atravessar ansiedade, esgotamento, tristeza ou momentos difíceis — por videochamada de onde você estiver ou no conforto da sua casa na Baixada Santista.
-    </p>
-    <div>
-      <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" class="btn">
-        Agendar Primeira Conversa pelo WhatsApp &rarr;
-      </a>
-    </div>
-    <div class="trust-strip">
-      <span>&#10003; 10 anos de experiência clínica</span>
-      <span>&#10003; Adolescentes (15+), Adultos e Idosos</span>
-      <span>&#10003; Manhã e Tarde • Recibo p/ Reembolso</span>
+    <div class="hero-grid">
+      <div>
+        <span class="badge">Psicanálise Winnicottiana • Online e Domiciliar ({PROFILE.crp})</span>
+        <h1>Psicóloga Online e Atendimento Domiciliar em Guarujá e Santos</h1>
+        <p class="hero-sub">
+          Um espaço seguro e sigiloso de escuta clínica (Psicanálise Winnicottiana) para atravessar ansiedade, esgotamento, tristeza ou momentos difíceis — por videochamada de onde você estiver ou no conforto da sua casa na Baixada Santista.
+        </p>
+        <div>
+          <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" class="btn">
+            Agendar Primeira Conversa pelo WhatsApp &rarr;
+          </a>
+        </div>
+        <div class="trust-strip">
+          <span>✓ 10 anos de experiência clínica</span>
+          <span>✓ Adolescentes (15+), Adultos e Idosos</span>
+          <span>✓ Manhã e Tarde • Recibo p/ Reembolso</span>
+        </div>
+      </div>
+
+      <div>
+        <img
+          src="/daniele-morais-psicologa.jpeg"
+          alt="Daniele Barbosa Pirriello de Morais - Psicóloga Clínica (CRP 06/136976)"
+          class="hero-photo"
+        />
+      </div>
     </div>
   </section>
 
-  <div class="card" style="overflow: hidden;">
+  <div class="card">
     <h2>Sobre Daniele Barbosa Pirriello de Morais</h2>
     <img
       src="/daniele-morais-psicologa.jpeg"
@@ -122,6 +134,44 @@ const homeCareCities = seoMatrix.pages.filter(
       <strong>Reembolso de Psicoterapia pelo Plano de Saúde</strong>
       <span>Como funciona o recibo particular para atendimento online ou domiciliar &rarr;</span>
     </a>
+  </div>
+
+  <h2>Perguntas Frequentes</h2>
+  <div style="margin-bottom: 2rem;">
+    <details class="faq-item">
+      <summary>Atende algum plano de saúde ou emite recibo para reembolso?</summary>
+      <div class="faq-answer">
+        O atendimento é particular, com emissão de recibo oficial (contendo CRP 06/136976, CPF e datas das sessões) para que você solicite o reembolso junto ao seu convênio médico, caso o seu plano ofereça a cobertura de livre escolha.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Como funciona o atendimento psicológico domiciliar em Guarujá e Santos?</summary>
+      <div class="faq-answer">
+        Nas cidades de Guarujá - SP e Santos - SP, realizo visitas clínicas em domicílio mediante disponibilidade de agenda. Essa modalidade é dedicada especialmente a idosos, pessoas com mobilidade reduzida ou pacientes em quadros depressivos agudos que dificultam o deslocamento.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Qual é a duração e a frequência das sessões?</summary>
+      <div class="faq-answer">
+        Cada sessão tem duração média de 50 minutos e ocorre, em geral, uma vez por semana, nos períodos da manhã ou da tarde, respeitando a singularidade e o ritmo de cada processo terapêutico.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>A psicoterapia online é segura e regulamentada?</summary>
+      <div class="faq-answer">
+        Sim. Possuo cadastro e-Psi ativo no Conselho Federal de Psicologia (Resolução CFP nº 11/2018). As sessões ocorrem por videochamada em ambiente sigiloso, exigindo apenas que você esteja em um espaço reservado e com conexão estável à internet.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Como saber o valor da consulta e agendar um horário?</summary>
+      <div class="faq-answer">
+        Em conformidade com o Código de Ética Profissional do Psicólogo, valores não são divulgados publicamente. Entre em contato diretamente pelo WhatsApp para tirar suas dúvidas e verificar os horários disponíveis.
+      </div>
+    </details>
   </div>
 
   <blockquote style="margin-top: 2rem; background: var(--accent); border-radius: 16px; padding: 1.75rem 2rem; border: 1px solid var(--border); position: relative;">
