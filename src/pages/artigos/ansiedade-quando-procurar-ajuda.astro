@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PROFILE, getWhatsAppLink } from '../../data/profile';
+
+const pageTitle = `Ansiedade: Quando Procurar Ajuda e Como a Psicoterapia Pode Ajudar | ${PROFILE.name}`;
+const pageDesc = "Sentir ansiedade de vez em quando é normal, mas quando ela começa a atrapalhar o sono, o trabalho e a rotina, vale procurar ajuda. Entenda os sinais e como funciona a psicoterapia online e domiciliar.";
+
+const articleSchema = {
+  "@type": "Article",
+  "headline": "Ansiedade: Quando Procurar Ajuda e Como a Psicoterapia Pode Ajudar",
+  "description": pageDesc,
+  "datePublished": "2026-12-09",
+  "author": { "@id": `${PROFILE.siteUrl}/#person` },
+  "publisher": { "@id": `${PROFILE.siteUrl}/#business` }
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath="/artigos/ansiedade-quando-procurar-ajuda"
+  schema={articleSchema}
+>
+  <nav style="font-size: 0.85rem; margin-bottom: 1rem; color: var(--muted);">
+    <a href="/" style="color: var(--primary); text-decoration: none;">Início</a> &rsaquo;
+    <span>Artigos Clínicos</span> &rsaquo;
+    <span>Ansiedade: Quando Procurar Ajuda</span>
+  </nav>
+
+  <article class="card">
+    <span class="badge">Ansiedade • {PROFILE.crp}</span>
+    <h1>Ansiedade: Quando Procurar Ajuda e Como a Psicoterapia Pode Ajudar</h1>
+    <p style="font-size: 1.12rem; color: var(--text);">
+      Sentir ansiedade de vez em quando é normal, mas quando ela começa a atrapalhar o sono, o trabalho e a rotina, vale procurar ajuda.
+    </p>
+
+    <p>
+      Sentir ansiedade antes de uma prova, de uma entrevista de emprego ou de uma decisão importante é uma reação comum. A ansiedade faz parte da vida e, em certa medida, até ajuda a nos preparar para os desafios.
+    </p>
+    <p>
+      O problema começa quando ela deixa de ser passageira e passa a ocupar muito espaço: quando o pensamento não desliga, o corpo vive em alerta e as tarefas do dia a dia ficam mais pesadas do que deveriam ser.
+    </p>
+
+    <h2>Sinais que merecem atenção</h2>
+    <p>
+      Cada pessoa vive a ansiedade de um jeito, mas alguns sinais aparecem com frequência:
+    </p>
+    <p><strong>&bull; Preocupação constante,</strong> mesmo sem um motivo claro.</p>
+    <p><strong>&bull; Dificuldade para dormir</strong> ou sono que não descansa.</p>
+    <p><strong>&bull; Tensão no corpo,</strong> cansaço e irritação.</p>
+    <p><strong>&bull; Dificuldade de concentração.</strong></p>
+    <p><strong>&bull; Medo de situações</strong> que antes eram tranquilas.</p>
+    <p><strong>&bull; Vontade de evitar</strong> lugares, pessoas ou compromissos.</p>
+    <p>
+      Nenhum desses sinais, sozinho, fecha um diagnóstico. Eles são um convite a olhar com mais carinho para o que está acontecendo — e, se for o caso, buscar ajuda profissional.
+    </p>
+
+    <h2>Quando procurar uma psicóloga</h2>
+    <p>
+      Vale procurar ajuda quando a ansiedade começa a atrapalhar a rotina: o trabalho rende menos, o sono piora, as relações ficam tensas ou as coisas que davam prazer passam a parecer pesadas demais.
+    </p>
+    <p>
+      Não é preciso esperar chegar ao limite. Procurar ajuda no começo pode tornar o processo mais leve — e não há nada de errado em pedir apoio para entender o que se está sentindo.
+    </p>
+
+    <h2>Como funciona a psicoterapia</h2>
+    <p>
+      A psicoterapia é um espaço de escuta segura e sigilosa, sem julgamentos. Nas sessões, a pessoa pode falar livremente sobre o que sente, sua história e suas dificuldades, no seu próprio ritmo.
+    </p>
+    <p>
+      A Daniele trabalha com a <strong>Psicanálise Winnicottiana</strong>, abordagem que valoriza o acolhimento — o chamado <em>holding</em> — e a construção de um ambiente seguro para que cada pessoa possa se conhecer melhor e encontrar seus próprios caminhos.
+    </p>
+    <p>
+      As sessões duram cerca de 50 minutos e acontecem geralmente uma vez por semana. O atendimento é para <strong>adolescentes a partir de 15 anos, adultos e idosos</strong>.
+    </p>
+
+    <h2>Atendimento online e domiciliar</h2>
+    <p>
+      A <strong>psicoterapia online</strong> atende pessoas de todo o Brasil, no conforto de casa, com o mesmo cuidado do atendimento presencial. É uma boa opção para quem tem a rotina apertada, mora longe ou prefere a praticidade do online.
+    </p>
+    <p>
+      Em Guarujá e Santos, a Daniele também realiza <strong>atendimento domiciliar</strong>, especialmente para idosos, pessoas com mobilidade reduzida ou em quadros de maior sofrimento emocional.
+    </p>
+    <p>
+      O atendimento é particular, com recibo para reembolso pelo plano de saúde. Os valores e a disponibilidade de horários são combinados diretamente pelo WhatsApp: <strong>(12) 98102-6474</strong>.
+    </p>
+
+    <h2>Atendimento para ansiedade na sua cidade</h2>
+    <p>
+      A Daniele atende pessoas com ansiedade em várias cidades, online e, em Guarujá e Santos, também em domicílio. Conheça as páginas de atendimento:
+    </p>
+    <p>
+      <a href="/atendimento/ansiedade-guaruja-sp">Ansiedade em Guarujá</a> •
+      <a href="/atendimento/ansiedade-santos-sp">Ansiedade em Santos</a> •
+      <a href="/atendimento/ansiedade-sao-vicente-sp">Ansiedade em São Vicente</a> •
+      <a href="/atendimento/ansiedade-praia-grande-sp">Ansiedade em Praia Grande</a> •
+      <a href="/atendimento/ansiedade-cubatao-sp">Ansiedade em Cubatão</a> •
+      <a href="/atendimento/ansiedade-bertioga-sp">Ansiedade em Bertioga</a> •
+      <a href="/atendimento/ansiedade-lorena-sp">Ansiedade em Lorena</a> •
+      <a href="/atendimento/ansiedade-piquete-sp">Ansiedade em Piquete</a> •
+      <a href="/atendimento/ansiedade-sao-paulo-sp">Ansiedade em São Paulo</a>
+    </p>
+
+    <div style="margin-top: 2rem; padding: 1.5rem; background: var(--accent); border-radius: 12px; border: 1px solid #cbd8cf;">
+      <h3>Pronto para dar o primeiro passo?</h3>
+      <p style="color: var(--text);">Envie uma mensagem pelo WhatsApp para verificar horários disponíveis pela manhã ou à tarde.</p>
+      <a href={getWhatsAppLink("Olá, Daniele! Li o artigo sobre ansiedade e gostaria de saber sobre horários disponíveis.")} target="_blank" rel="noopener noreferrer" class="btn">
+        Agendar Primeira Conversa pelo WhatsApp
+      </a>
+    </div>
+  </article>
+</BaseLayout>
