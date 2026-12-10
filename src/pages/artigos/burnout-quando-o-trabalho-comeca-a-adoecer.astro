@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PROFILE, getWhatsAppLink } from '../../data/profile';
+
+const pageTitle = `Burnout: Quando o Trabalho Começa a Adoecer e Como a Psicoterapia Pode Ajudar | ${PROFILE.name}`;
+const pageDesc = "O burnout não é só estar cansado do trabalho: é um desgaste que vai se acumulando. Entenda os sinais, a diferença para o estresse passageiro e como funciona a psicoterapia online e domiciliar.";
+
+const articleSchema = {
+  "@type": "Article",
+  "headline": "Burnout: Quando o Trabalho Começa a Adoecer e Como a Psicoterapia Pode Ajudar",
+  "description": pageDesc,
+  "datePublished": "2026-12-10",
+  "author": { "@id": `${PROFILE.siteUrl}/#person` },
+  "publisher": { "@id": `${PROFILE.siteUrl}/#business` }
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath="/artigos/burnout-quando-o-trabalho-comeca-a-adoecer"
+  schema={articleSchema}
+>
+  <nav style="font-size: 0.85rem; margin-bottom: 1rem; color: var(--muted);">
+    <a href="/" style="color: var(--primary); text-decoration: none;">Início</a> &rsaquo;
+    <span>Artigos Clínicos</span> &rsaquo;
+    <span>Burnout: Quando o Trabalho Começa a Adoecer</span>
+  </nav>
+
+  <article class="card">
+    <span class="badge">Burnout • {PROFILE.crp}</span>
+    <h1>Burnout: Quando o Trabalho Começa a Adoecer e Como a Psicoterapia Pode Ajudar</h1>
+    <p style="font-size: 1.12rem; color: var(--text);">
+      Sentir cansaço depois de uma semana puxada é normal, mas quando o esgotamento não passa nem depois do descanso, vale olhar com mais atenção.
+    </p>
+
+    <p>
+      O burnout — também chamado de síndrome do esgotamento profissional — não é só estar cansado do trabalho. É um desgaste que vai se acumulando: a energia some, o prazer pelo que se faz diminui e até as tarefas de antes passam a pesar demais.
+    </p>
+
+    <h2>O que é o burnout</h2>
+    <p>
+      O burnout costuma aparecer quando a sobrecarga no trabalho se mantém por muito tempo, com pouca pausa, pouco reconhecimento ou pouca margem para respirar. Não é falta de força de vontade, nem preguiça. É o corpo e a mente pedindo uma pausa que não chegou.
+    </p>
+    <p>
+      Ele pode aparecer em qualquer profissão — e também em quem cuida de outras pessoas em tempo integral, estuda sem parar ou vive sob pressão constante.
+    </p>
+
+    <h2>Sinais que merecem atenção</h2>
+    <p>
+      Cada pessoa vive o burnout de um jeito, mas alguns sinais aparecem com frequência:
+    </p>
+    <p><strong>&bull; Cansaço que não passa,</strong> mesmo depois de dormir ou descansar no fim de semana.</p>
+    <p><strong>&bull; Dificuldade para se concentrar</strong> e lapsos de memória no dia a dia.</p>
+    <p><strong>&bull; Irritação e impaciência</strong> com coisas que antes não incomodavam.</p>
+    <p><strong>&bull; Distanciamento do trabalho,</strong> com perda de sentido no que se faz.</p>
+    <p><strong>&bull; Dores de cabeça, tensão no corpo</strong> e alterações no sono.</p>
+    <p><strong>&bull; Sensação de não dar conta,</strong> mesmo se esforçando cada vez mais.</p>
+    <p><strong>&bull; Vontade de evitar</strong> o trabalho, compromissos e pessoas.</p>
+    <p>
+      Nenhum desses sinais, sozinho, fecha um diagnóstico. Eles são um convite a olhar com mais carinho para o que está acontecendo — e, se for o caso, buscar ajuda profissional.
+    </p>
+
+    <h2>Burnout não é o mesmo que estresse passageiro</h2>
+    <p>
+      O estresse de um prazo apertado costuma passar quando a pressão diminui. No burnout, o cansaço continua mesmo quando a rotina dá uma trégua — e a pessoa percebe que já não se reconhece no próprio ritmo.
+    </p>
+    <p>
+      Também é comum o burnout andar junto com ansiedade e dificuldade para dormir. Por isso, vale conversar com uma profissional para entender o que está acontecendo, sem pressa de rotular.
+    </p>
+
+    <h2>Quando procurar uma psicóloga</h2>
+    <p>
+      Vale procurar ajuda quando o trabalho começa a atrapalhar a saúde, o sono e as relações: quando acordar já cansada vira rotina, quando o domingo à noite traz angústia, ou quando o descanso não devolve mais a energia.
+    </p>
+    <p>
+      Não é preciso esperar chegar ao limite. Procurar ajuda no começo pode tornar o processo mais leve — e não há nada de errado em pedir apoio para entender o que se está sentindo.
+    </p>
+
+    <h2>Como funciona a psicoterapia</h2>
+    <p>
+      A psicoterapia é um espaço de escuta segura e sigilosa, sem julgamentos. Nas sessões, a pessoa pode falar livremente sobre o que sente, sua história e suas dificuldades, no seu próprio ritmo.
+    </p>
+    <p>
+      A Daniele trabalha com a <strong>Psicanálise Winnicottiana</strong>, abordagem que valoriza o acolhimento — o chamado <em>holding</em> — e a construção de um ambiente seguro para que cada pessoa possa se conhecer melhor e encontrar seus próprios caminhos.
+    </p>
+    <p>
+      As sessões duram cerca de 50 minutos e acontecem geralmente uma vez por semana. O atendimento é para <strong>adolescentes a partir de 15 anos, adultos e idosos</strong>.
+    </p>
+
+    <h2>Atendimento online e domiciliar</h2>
+    <p>
+      A <strong>psicoterapia online</strong> atende pessoas de todo o Brasil, no conforto de casa, com o mesmo cuidado do atendimento presencial. É uma boa opção para quem tem a rotina apertada, mora longe ou prefere a praticidade do online.
+    </p>
+    <p>
+      Em Guarujá e Santos, a Daniele também realiza <strong>atendimento domiciliar</strong>, especialmente para idosos, pessoas com mobilidade reduzida ou em quadros de maior sofrimento emocional.
+    </p>
+    <p>
+      O atendimento é particular, com recibo para reembolso pelo plano de saúde. Os valores e a disponibilidade de horários são combinados diretamente pelo WhatsApp: <strong>(12) 98102-6474</strong>.
+    </p>
+
+    <h2>Atendimento para burnout e estresse profissional na sua cidade</h2>
+    <p>
+      A Daniele atende pessoas com burnout e estresse profissional em várias cidades, online e, em Guarujá e Santos, também em domicílio. Conheça as páginas de atendimento:
+    </p>
+    <p>
+      <a href="/atendimento/burnout-e-estresse-profissional-guaruja-sp">Burnout e estresse profissional em Guarujá</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-santos-sp">Burnout e estresse profissional em Santos</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-sao-vicente-sp">Burnout e estresse profissional em São Vicente</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-praia-grande-sp">Burnout e estresse profissional em Praia Grande</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-cubatao-sp">Burnout e estresse profissional em Cubatão</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-bertioga-sp">Burnout e estresse profissional em Bertioga</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-lorena-sp">Burnout e estresse profissional em Lorena</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-piquete-sp">Burnout e estresse profissional em Piquete</a> •
+      <a href="/atendimento/burnout-e-estresse-profissional-sao-paulo-sp">Burnout e estresse profissional em São Paulo</a>
+    </p>
+
+    <div style="margin-top: 2rem; padding: 1.5rem; background: var(--accent); border-radius: 12px; border: 1px solid #cbd8cf;">
+      <h3>Pronto para dar o primeiro passo?</h3>
+      <p style="color: var(--text);">Envie uma mensagem pelo WhatsApp para verificar horários disponíveis pela manhã ou à tarde.</p>
+      <a href={getWhatsAppLink("Olá, Daniele! Li o artigo sobre burnout e gostaria de saber sobre horários disponíveis.")} target="_blank" rel="noopener noreferrer" class="btn">
+        Agendar Primeira Conversa pelo WhatsApp
+      </a>
+    </div>
+  </article>
+</BaseLayout>
